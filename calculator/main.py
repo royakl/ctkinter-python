@@ -113,7 +113,7 @@ def handle_key(event):
             calculate   ()
     if event.char=="-":
             displayFn(event.char)
-    if event6.char=="/":
+    if event.char=="/":
             displayFn(event.char)
     
 app.bind("<Key>",handle_key)
